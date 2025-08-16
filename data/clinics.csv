@@ -1,0 +1,13 @@
+name,category,area,address,phone,website,google_rating,open_hours,featured,sponsored,lat,lng
+Glow Aesthetic Clinic,Dermatology & Skin,Jumeirah,Jumeirah Beach Rd,+971-4-000-0001,https://example.com,4.6,Mon–Sun 10am–9pm,true,true,25.2000,55.2500
+Elite Botox Center,Botox & Fillers,DIFC,DIFC Gate Ave,+971-4-000-0002,https://example.com,4.5,Mon–Sat 10am–8pm,true,false,25.2100,55.2800
+Nova Laser Studio,Laser Hair Removal,Al Barsha,Al Barsha 1,+971-4-000-0003,https://example.com,4.4,Daily 10am–10pm,false,false,25.1100,55.2000
+Smile Design Boutique,Dental Aesthetics,JLT,Cluster X,+971-4-000-0004,https://example.com,4.7,Mon–Sun 9am–9pm,true,false,25.0700,55.1400
+Regrow Hair Clinic,Hair Transplant,Deira,Al Rigga,+971-4-000-0005,https://example.com,4.3,Mon–Sat 10am–8pm,false,false,25.2700,55.3200
+Contours Body Lounge,Body Contouring,City Walk,Al Safa St,+971-4-000-0006,https://example.com,4.5,Daily 10am–10pm,false,true,25.2105,55.2605
+ClearSkin Lab,Acne & Scar,Jumeirah,Jumeirah 3,+971-4-000-0007,https://example.com,4.4,Mon–Sun 10am–9pm,false,false,25.1850,55.2290
+Refine Aesthetics,Cosmetic Surgery,Umm Suqeim,Umm Suqeim 2,+971-4-000-0008,https://example.com,4.6,Mon–Sat 10am–8pm,true,false,25.1420,55.2120
+Pearl Whitening Studio,Teeth Whitening,Downtown,BLVD,+971-4-000-0009,https://example.com,4.2,Daily 11am–9pm,false,false,25.1970,55.2740
+DermaPlus Clinic,Dermatology & Skin,Al Wasl,Al Wasl Rd,+971-4-000-0010,https://example.com,4.3,Mon–Sun 10am–9pm,false,false,25.1990,55.2470
+Silhouette Aesthetics,Non-surgical Facelift,Marina,Dubai Marina Walk,+971-4-000-0011,https://example.com,4.6,Daily 10am–9pm,true,false,25.0800,55.1400
+Crystal IV Lounge,IV Drips & Wellness,Business Bay,Marasi Dr,+971-4-000-0012,https://example.com,4.5,Daily 10am–10pm,false,false,25.1900,55.2700

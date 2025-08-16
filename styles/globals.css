@@ -1,0 +1,10 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-slate-950 text-slate-100; }
+a { @apply text-blue-300 hover:text-blue-200 underline; }
+.container { @apply mx-auto max-w-6xl px-4; }
+.card { @apply rounded-2xl bg-slate-900/60 shadow-xl border border-slate-800; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium bg-blue-600 hover:bg-blue-500 text-white; }
+.badge { @apply inline-block text-xs px-2 py-0.5 rounded-full border border-slate-700; }
